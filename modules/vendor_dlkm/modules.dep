@@ -83,7 +83,7 @@
 /vendor/lib/modules/cnss_prealloc.ko:
 /vendor/lib/modules/lpass_cdc_va_macro_dlkm.ko: /vendor/lib/modules/swr_ctrl_dlkm.ko /vendor/lib/modules/wcd_core_dlkm.ko /vendor/lib/modules/lpass_cdc_dlkm.ko /vendor/lib/modules/typec_analog_acc_dlkm.ko /vendor/lib/modules/spf_core_dlkm.ko /vendor/lib/modules/gpr_dlkm.ko /vendor/lib/modules/snd_event_dlkm.ko /vendor/lib/modules/q6_notifier_dlkm.ko /vendor/lib/modules/q6_pdr_dlkm.ko /vendor/lib/modules/swr_dlkm.ko /vendor/lib/modules/ucsi_qti_glink.ko /vendor/lib/modules/qti_pmic_glink.ko /vendor/lib/modules/pdr_interface.ko /vendor/lib/modules/qmi_helpers.ko /vendor/lib/modules/rproc_qcom_common.ko /vendor/lib/modules/qcom_smd.ko /vendor/lib/modules/qcom_glink_smem.ko /vendor/lib/modules/qcom_glink.ko
 /vendor/lib/modules/hwmon.ko:
-/vendor/lib/modules/mca_buckchg_jeita.ko: /vendor/lib/modules/mca_platform_loadsw_class.ko /vendor/lib/modules/mca_smart_charge.ko /vendor/lib/modules/mca_platform_fg_ic_ops.ko /vendor/lib/modules/mca_hwid.ko /vendor/lib/modules/mca_common.ko /vendor/lib/modules/mca_strategy_class.ko /vendor/lib/modules/mca_charge_mievent.ko /vendor/lib/modules/mca_strategy_fg_class.ko /vendor/lib/modules/mca_parse_dts.ko /vendor/lib/modules/mca_log.ko /vendor/lib/modules/mca_event.ko /vendor/lib/modules/mca_sysfs.ko
+/vendor/lib/modules/mca_buckchg_jeita.ko: /vendor/lib/modules/mca_platform_loadsw_class.ko /vendor/lib/modules/mca_smart_charge.ko /vendor/lib/modules/mca_platform_fg_ic_ops.ko /vendor/lib/modules/charger_partition.ko /vendor/lib/modules/mca_hwid.ko /vendor/lib/modules/mca_common.ko /vendor/lib/modules/mca_strategy_class.ko /vendor/lib/modules/mca_charge_mievent.ko /vendor/lib/modules/mca_strategy_fg_class.ko /vendor/lib/modules/mca_parse_dts.ko /vendor/lib/modules/mca_log.ko /vendor/lib/modules/mca_event.ko /vendor/lib/modules/mca_sysfs.ko
 /vendor/lib/modules/mca_common.ko: /vendor/lib/modules/mca_log.ko /vendor/lib/modules/mca_event.ko /vendor/lib/modules/mca_sysfs.ko
 /vendor/lib/modules/leds-qcom-flash.ko:
 /vendor/lib/modules/mpam.ko:
@@ -106,7 +106,7 @@
 /vendor/lib/modules/msm_geni_serial.ko:
 /vendor/lib/modules/phy-msm-ssusb-qmp.ko:
 /vendor/lib/modules/mem-offline.ko:
-/vendor/lib/modules/msm_kgsl.ko: /vendor/lib/modules/synx-driver.ko /vendor/lib/modules/msm_hw_fence.ko /vendor/lib/modules/qcom_q6v5_pas.ko /vendor/lib/modules/qcom_pil_info.ko /vendor/lib/modules/qcom_q6v5.ko /vendor/lib/modules/qcom_sysmon.ko /vendor/lib/modules/perfmgr.ko /vendor/lib/modules/msm_sysstats.ko /vendor/lib/modules/msm_performance.ko /vendor/lib/modules/qcom_ramdump.ko /vendor/lib/modules/qcom_va_minidump.ko /vendor/lib/modules/coresight.ko /vendor/lib/modules/qmi_helpers.ko /vendor/lib/modules/rproc_qcom_common.ko /vendor/lib/modules/qcom_smd.ko /vendor/lib/modules/qcom_glink_smem.ko /vendor/lib/modules/qcom_glink.ko
+/vendor/lib/modules/msm_kgsl.ko: /vendor/lib/modules/synx-driver.ko /vendor/lib/modules/msm_hw_fence.ko /vendor/lib/modules/qcom_q6v5_pas.ko /vendor/lib/modules/qcom_pil_info.ko /vendor/lib/modules/qcom_q6v5.ko /vendor/lib/modules/qcom_sysmon.ko /vendor/lib/modules/perfmgr.ko /vendor/lib/modules/msm_sysstats.ko /vendor/lib/modules/governor_msm_adreno_tz.ko /vendor/lib/modules/msm_performance.ko /vendor/lib/modules/qcom_ramdump.ko /vendor/lib/modules/qcom_va_minidump.ko /vendor/lib/modules/coresight.ko /vendor/lib/modules/qmi_helpers.ko /vendor/lib/modules/rproc_qcom_common.ko /vendor/lib/modules/qcom_smd.ko /vendor/lib/modules/qcom_glink_smem.ko /vendor/lib/modules/qcom_glink.ko
 /vendor/lib/modules/mpam_msc_slc.ko: /vendor/lib/modules/mpam_msc.ko
 /vendor/lib/modules/debugcc-sun.ko:
 /vendor/lib/modules/tmecom-intf.ko:
@@ -163,7 +163,7 @@
 /vendor/lib/modules/governor_gpubw_mon.ko:
 /vendor/lib/modules/mca_soc_limit.ko: /vendor/lib/modules/mca_strategy_fg_class.ko /vendor/lib/modules/mca_log.ko /vendor/lib/modules/mca_event.ko /vendor/lib/modules/mca_sysfs.ko
 /vendor/lib/modules/dynpf_scmi.ko:
-/vendor/lib/modules/mca_smart_charge.ko: /vendor/lib/modules/mca_hwid.ko /vendor/lib/modules/mca_common.ko /vendor/lib/modules/mca_strategy_class.ko /vendor/lib/modules/mca_charge_mievent.ko /vendor/lib/modules/mca_strategy_fg_class.ko /vendor/lib/modules/mca_parse_dts.ko /vendor/lib/modules/mca_log.ko /vendor/lib/modules/mca_event.ko /vendor/lib/modules/mca_sysfs.ko
+/vendor/lib/modules/mca_smart_charge.ko: /vendor/lib/modules/charger_partition.ko /vendor/lib/modules/mca_hwid.ko /vendor/lib/modules/mca_common.ko /vendor/lib/modules/mca_strategy_class.ko /vendor/lib/modules/mca_charge_mievent.ko /vendor/lib/modules/mca_strategy_fg_class.ko /vendor/lib/modules/mca_parse_dts.ko /vendor/lib/modules/mca_log.ko /vendor/lib/modules/mca_event.ko /vendor/lib/modules/mca_sysfs.ko
 /vendor/lib/modules/ftun.ko:
 /vendor/lib/modules/rdbg.ko:
 /vendor/lib/modules/mtd_blkdevs.ko: /vendor/lib/modules/mtd.ko
@@ -257,7 +257,7 @@
 /vendor/lib/modules/mca_parse_dts.ko: /vendor/lib/modules/mca_log.ko /vendor/lib/modules/mca_event.ko /vendor/lib/modules/mca_sysfs.ko
 /vendor/lib/modules/mca_strategy_fg_class.ko:
 /vendor/lib/modules/hardwareinfo.ko:
-/vendor/lib/modules/mca_charger_thermal.ko: /vendor/lib/modules/mca_qcom_smem.ko /vendor/lib/modules/mca_smart_charge.ko /vendor/lib/modules/mca_platform_fg_ic_ops.ko /vendor/lib/modules/mca_hwid.ko /vendor/lib/modules/mca_protocol_class.ko /vendor/lib/modules/mca_common.ko /vendor/lib/modules/mca_strategy_class.ko /vendor/lib/modules/mca_charge_mievent.ko /vendor/lib/modules/mca_strategy_fg_class.ko /vendor/lib/modules/mca_parse_dts.ko /vendor/lib/modules/mca_log.ko /vendor/lib/modules/mca_event.ko /vendor/lib/modules/mca_sysfs.ko
+/vendor/lib/modules/mca_charger_thermal.ko: /vendor/lib/modules/mca_qcom_smem.ko /vendor/lib/modules/mca_smart_charge.ko /vendor/lib/modules/mca_platform_fg_ic_ops.ko /vendor/lib/modules/charger_partition.ko /vendor/lib/modules/mca_hwid.ko /vendor/lib/modules/mca_protocol_class.ko /vendor/lib/modules/mca_common.ko /vendor/lib/modules/mca_strategy_class.ko /vendor/lib/modules/mca_charge_mievent.ko /vendor/lib/modules/mca_strategy_fg_class.ko /vendor/lib/modules/mca_parse_dts.ko /vendor/lib/modules/mca_log.ko /vendor/lib/modules/mca_event.ko /vendor/lib/modules/mca_sysfs.ko
 /vendor/lib/modules/mca_log.ko: /vendor/lib/modules/mca_event.ko /vendor/lib/modules/mca_sysfs.ko
 /vendor/lib/modules/qti_battery_debug.ko: /vendor/lib/modules/qti_pmic_glink.ko /vendor/lib/modules/pdr_interface.ko /vendor/lib/modules/qmi_helpers.ko /vendor/lib/modules/rproc_qcom_common.ko /vendor/lib/modules/qcom_smd.ko /vendor/lib/modules/qcom_glink_smem.ko /vendor/lib/modules/qcom_glink.ko
 /vendor/lib/modules/cfg80211.ko:
@@ -297,7 +297,7 @@
 /vendor/lib/modules/mca_platform_buckchg_class.ko:
 /vendor/lib/modules/usb_f_qdss.ko: /vendor/lib/modules/dwc3-msm.ko /vendor/lib/modules/repeater.ko /vendor/lib/modules/redriver.ko /vendor/lib/modules/wcd_usbss_i2c.ko /vendor/lib/modules/ucsi_qti_glink.ko /vendor/lib/modules/qti_pmic_glink.ko /vendor/lib/modules/pdr_interface.ko /vendor/lib/modules/qmi_helpers.ko /vendor/lib/modules/mca_sysfs.ko /vendor/lib/modules/rproc_qcom_common.ko /vendor/lib/modules/qcom_smd.ko /vendor/lib/modules/qcom_glink_smem.ko /vendor/lib/modules/qcom_glink.ko
 /vendor/lib/modules/mi_cam.ko:
-/vendor/lib/modules/mi_thermal_interface.ko: /vendor/lib/modules/mca_smart_charge.ko /vendor/lib/modules/mca_hwid.ko /vendor/lib/modules/mca_common.ko /vendor/lib/modules/mca_strategy_class.ko /vendor/lib/modules/mca_charge_mievent.ko /vendor/lib/modules/mca_strategy_fg_class.ko /vendor/lib/modules/mca_parse_dts.ko /vendor/lib/modules/mca_log.ko /vendor/lib/modules/mca_event.ko /vendor/lib/modules/mca_sysfs.ko /vendor/lib/modules/panel_event_notifier.ko
+/vendor/lib/modules/mi_thermal_interface.ko: /vendor/lib/modules/mca_smart_charge.ko /vendor/lib/modules/charger_partition.ko /vendor/lib/modules/mca_hwid.ko /vendor/lib/modules/mca_common.ko /vendor/lib/modules/mca_strategy_class.ko /vendor/lib/modules/mca_charge_mievent.ko /vendor/lib/modules/mca_strategy_fg_class.ko /vendor/lib/modules/mca_parse_dts.ko /vendor/lib/modules/mca_log.ko /vendor/lib/modules/mca_event.ko /vendor/lib/modules/mca_sysfs.ko /vendor/lib/modules/panel_event_notifier.ko
 /vendor/lib/modules/coresight-tgu.ko: /vendor/lib/modules/coresight.ko
 /vendor/lib/modules/ipam.ko: /vendor/lib/modules/usb_f_gsi.ko /vendor/lib/modules/dwc3-msm.ko /vendor/lib/modules/repeater.ko /vendor/lib/modules/redriver.ko /vendor/lib/modules/rmnet_mem.ko /vendor/lib/modules/qcom_ramdump.ko /vendor/lib/modules/gsim.ko /vendor/lib/modules/qcom_va_minidump.ko /vendor/lib/modules/wcd_usbss_i2c.ko /vendor/lib/modules/ucsi_qti_glink.ko /vendor/lib/modules/qti_pmic_glink.ko /vendor/lib/modules/pdr_interface.ko /vendor/lib/modules/qmi_helpers.ko /vendor/lib/modules/mca_sysfs.ko /vendor/lib/modules/rproc_qcom_common.ko /vendor/lib/modules/qcom_smd.ko /vendor/lib/modules/qcom_glink_smem.ko /vendor/lib/modules/qcom_glink.ko
 /vendor/lib/modules/xiaomi_wifi_gpio.ko:

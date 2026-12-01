@@ -165,6 +165,7 @@ mca_path_control.ko
 mca_lpd_detect.ko
 mca_vbat_ovp_monitor.ko
 mca_ibat_ocp_monitor.ko
+mca_pwm_fan.ko
 mca_smart_charge.ko
 charger_partition.ko
 qcom-spmi-temp-alarm.ko
@@ -192,8 +193,7 @@ mem_object.ko
 qcom-rng.ko
 unfairmem.ko
 mi_mempool.ko
-mi_perf_memory.ko
-binder_prio.ko
+mi_reclaim.ko
 scene_swappiness.ko
 qcom_pil_info.ko
 rproc_qcom_common.ko
@@ -226,8 +226,9 @@ mi_ubt_test.ko
 bootmonitor.ko
 mi_trace.ko
 swinfo.ko
+dump_binder.ko
+rss_monitor.ko
 perfmgr.ko
-migt.ko
 unionpower.ko
 powersave.ko
 ofpart.ko
@@ -270,11 +271,10 @@ qrtr-smd.ko
 qrtr-tun.ko
 qrtr-mhi.ko
 sla.ko
-miwill.ko
 minet.ko
 miicmpfilter.ko
 mibbr.ko
-ftun.ko
+miscore.ko
 matt.ko
 qca_cld3_kiwi_v2.ko
 cnss2.ko
@@ -391,6 +391,7 @@ radio-i2c-rtc6226-qca.ko
 btfmcodec.ko
 btfm_slim_codec.ko
 bt_fm_swr.ko
+tango32.ko
 xiaomi_touch.ko
 goodix_core.ko
 qca_cld3_kiwi_v2.ko

@@ -51,6 +51,9 @@ alias of:N*T*Cqcom,sdxkova-pcie-pdcC* pcie_pdc
 alias platform:q2spi_geni q2spi_geni
 alias of:N*T*Cqcom,q2spi-msm-geni q2spi_geni
 alias of:N*T*Cqcom,q2spi-msm-geniC* q2spi_geni
+alias platform:pwm-fan mca_pwm_fan
+alias of:N*T*Cxm,xm-pwm-fan mca_pwm_fan
+alias of:N*T*Cxm,xm-pwm-fanC* mca_pwm_fan
 alias of:N*T*Cqcom,adsp-notify q6_notifier_dlkm
 alias of:N*T*Cqcom,adsp-notifyC* q6_notifier_dlkm
 alias of:N*T*Cqcom,pm8941-pwrkey pm8941_pwrkey
@@ -579,11 +582,8 @@ alias of:N*T*Cqcom,sun-cvp msm_eva
 alias of:N*T*Cqcom,sun-cvpC* msm_eva
 alias of:N*T*Cqcom,tuna-cvp msm_eva
 alias of:N*T*Cqcom,tuna-cvpC* msm_eva
-alias rtnl-link-miwill miwill
 alias of:N*T*Cqcom,usb-snps-eusb2-phy phy_msm_snps_eusb2
 alias of:N*T*Cqcom,usb-snps-eusb2-phyC* phy_msm_snps_eusb2
-alias ftun ftun
-alias tcp-ulp-ftun ftun
 alias rtnl-link-miicmpfilter miicmpfilter
 alias st54spi_gpio stm_st54se_gpio
 alias of:N*T*Cst,st54spi_gpio stm_st54se_gpio

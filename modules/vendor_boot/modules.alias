@@ -92,6 +92,9 @@ alias of:N*T*Cqcom,tsens-v1 qcom_tsens
 alias of:N*T*Cqcom,tsens-v1C* qcom_tsens
 alias of:N*T*Cqcom,tsens-v2 qcom_tsens
 alias of:N*T*Cqcom,tsens-v2C* qcom_tsens
+alias platform:pwm-fan mca_pwm_fan
+alias of:N*T*Cxm,xm-pwm-fan mca_pwm_fan
+alias of:N*T*Cxm,xm-pwm-fanC* mca_pwm_fan
 alias of:N*T*Cqcom,pdc qcom_pdc
 alias of:N*T*Cqcom,pdcC* qcom_pdc
 alias of:N*T*Cqcom,pm8941-pwrkey pm8941_pwrkey
